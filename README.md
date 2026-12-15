@@ -127,8 +127,8 @@
 <img src="https://img.shields.io/badge/Python-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/FastAPI-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/SQLite-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/React-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/GCP-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/LLM-2C5364?style=flat-square" />
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/PrathushPillai/food_ai_data_project">🍔 Food AI Data Project</a></h3>
-<sub>Aug 2026</sub>
+<h3><a href="https://github.com/PrathushPillai/foodlens">🍔 FoodLens</a></h3>
+<sub>Aug 2026 · AI-powered food delivery analytics</sub>
 <p>End-to-end batch pipeline (AWS S3 to Snowflake to dbt to Airflow) on Medallion Architecture processing 10M+ orders with incremental MERGE models and automated dbt tests, plus an OpenAI layer for review sentiment, RAG chat, and text-to-SQL.</p>
 <img src="https://img.shields.io/badge/AWS%20S3-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/Snowflake-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/dbt-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/Airflow-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/OpenAI-2C5364?style=flat-square" />
 </td>
@@ -176,7 +176,7 @@
 
 <table width="100%">
 <tr><td width="34%"><b>LLM-powered multi-agent systems</b></td><td><img src="https://img.shields.io/badge/status-daily%20driver-22C55E?style=flat-square" /></td><td>Built the AI Research Agent System (MCP + Claude + OpenAI); now exploring LangGraph for stateful multi-step agents</td></tr>
-<tr><td><b>RAG pipelines</b></td><td><img src="https://img.shields.io/badge/status-actively%20building-38BDF8?style=flat-square" /></td><td>Shipped a RAG + text-to-SQL layer on the Food AI Data Project; expanding into vector search (Pinecone/Chroma)</td></tr>
+<tr><td><b>RAG pipelines</b></td><td><img src="https://img.shields.io/badge/status-actively%20building-38BDF8?style=flat-square" /></td><td>Shipped a RAG + text-to-SQL layer on FoodLens; expanding into vector search (Pinecone/Chroma)</td></tr>
 <tr><td><b>Model Context Protocol (MCP)</b></td><td><img src="https://img.shields.io/badge/status-hands--on-38BDF8?style=flat-square" /></td><td>Core to how the AI Research Agent connects to live data tools — relevant to ETL/orchestration work</td></tr>
 <tr><td><b>dbt + Airflow orchestration</b></td><td><img src="https://img.shields.io/badge/status-daily%20driver-22C55E?style=flat-square" /></td><td>Personal pipeline project, production-pattern practice</td></tr>
 <tr><td><b>Databricks + PySpark at scale</b></td><td><img src="https://img.shields.io/badge/status-daily%20driver-22C55E?style=flat-square" /></td><td>Used in LA Crime Analytics + IMDb Analytics Platform</td></tr>
