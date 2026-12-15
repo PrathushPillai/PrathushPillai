@@ -118,25 +118,38 @@
 
 ### Featured projects
 
-<div align="center">
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/PrathushPillai/FreshJobs">🚀 FreshJobs</a></h3>
+<sub>Nov 2026 – Present · Live</sub>
+<p>Real-time job aggregation &amp; visa-sponsorship platform. Polls 50,000+ employer job boards across 20+ hiring systems, tracking 2.8M+ open jobs. Cut full board checks from 72 to 6-8 min and search from 6-40s to 0.2-2s; joins 1M+ DOL H-1B records and an LLM reader that flags work-authorization limits (98.6% precision, 100% recall).</p>
+<img src="https://img.shields.io/badge/Python-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/FastAPI-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/SQLite-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/React-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/GCP-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/LLM-2C5364?style=flat-square" />
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/PrathushPillai/food_ai_data_project">🍔 Food AI Data Project</a></h3>
+<sub>Aug 2026</sub>
+<p>End-to-end batch pipeline (AWS S3 to Snowflake to dbt to Airflow) on Medallion Architecture processing 10M+ orders with incremental MERGE models and automated dbt tests, plus an OpenAI layer for review sentiment, RAG chat, and text-to-SQL.</p>
+<img src="https://img.shields.io/badge/AWS%20S3-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/Snowflake-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/dbt-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/Airflow-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/OpenAI-2C5364?style=flat-square" />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/PrathushPillai/multi-agent-system">🤖 AI Research Agent System</a></h3>
+<sub>Jun 2026</sub>
+<p>Multi-agent system using MCP (Model Context Protocol) to connect Claude and OpenAI to external tools and data sources, chaining tool calls and reasoning steps to automate multi-step research with minimal human input.</p>
+<img src="https://img.shields.io/badge/Python-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/MCP-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/Claude-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/OpenAI-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/LangChain-2C5364?style=flat-square" />
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/PrathushPillai/IMDB_Movies_ETL">🎬 IMDb Analytics Platform</a></h3>
+<sub>Dec 2025</sub>
+<p>Databricks Medallion pipeline (Bronze, Silver, Gold) consolidating multiple IMDb datasets into a Snowflake star schema, with Power BI and Tableau dashboards on movie trends, ratings, and genre performance.</p>
+<img src="https://img.shields.io/badge/Databricks-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/PySpark-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/Snowflake-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/Power%20BI-2C5364?style=flat-square" /> <img src="https://img.shields.io/badge/Tableau-2C5364?style=flat-square" />
+</td>
+</tr>
+</table>
 
-<a href="https://github.com/PrathushPillai/FreshJobs">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=PrathushPillai&repo=FreshJobs&theme=tokyonight&hide_border=true&bg_color=0F2027&title_color=38BDF8" />
-</a>
-<a href="https://github.com/PrathushPillai/IMDB_Movies_ETL">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=PrathushPillai&repo=IMDB_Movies_ETL&theme=tokyonight&hide_border=true&bg_color=0F2027&title_color=38BDF8" />
-</a>
-<a href="https://github.com/PrathushPillai/End-to-End-LA-Crime-Analytics_Group4">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=PrathushPillai&repo=End-to-End-LA-Crime-Analytics_Group4&theme=tokyonight&hide_border=true&bg_color=0F2027&title_color=38BDF8" />
-</a>
-
-</div>
-
-- **[FreshJobs — Real-Time Job Aggregation & Visa-Sponsorship Platform](https://github.com/PrathushPillai/FreshJobs)** *(Nov 2026 – Present, live)* — Pipeline polling 50,000+ employer boards across 20+ hiring systems every 5-30 min, tracking 2.8M+ jobs; parallelized polling across 5 workers (72min → 6-8min) and sped full-text search 6-40s → 0.2-2s while cutting the DB from 27GB → 13.6GB; joins DOL H-1B + E-Verify data to every employer; LLM-based (Groq) work-authorization classifier (98.6% precision, 100% recall) and embeddings-based resume-to-job matching; deployed on GCP with self-healing monitoring. `Python` `FastAPI` `React` `TypeScript` `GCP`
-- **[Food AI Data Project](https://github.com/PrathushPillai/food_ai_data_project)** — End-to-end batch pipeline (AWS S3 → Snowflake → dbt → Airflow) on Medallion Architecture processing 10M+ orders; OpenAI-powered RAG layer for review sentiment enrichment, RAG-based chat, and text-to-SQL querying.
-- **[AI Research Agent System](https://github.com/PrathushPillai/multi-agent-system)** — Multi-agent, agentic workflow system using MCP (Model Context Protocol), Claude and OpenAI APIs to connect LLMs to external tools and data sources for automated, multi-step research and reporting.
-- **[IMDb Analytics Platform](https://github.com/PrathushPillai/IMDB_Movies_ETL)** — Medallion Architecture ETL integrating multiple datasets into a modeled Snowflake warehouse; Tableau + Power BI dashboards on top.
-- **[End-to-End LA Crime Analytics](https://github.com/PrathushPillai/End-to-End-LA-Crime-Analytics_Group4)** — PySpark pipeline processing large, complex datasets; SCD-modeled schema for scalable reporting.
+<sub>More: <a href="https://github.com/PrathushPillai/End-to-End-LA-Crime-Analytics_Group4">End-to-End LA Crime Analytics</a> (PySpark, Databricks, Snowflake, SCD, Power BI)</sub>
 
 <br/>
 
@@ -182,9 +195,6 @@
 
 <img src="https://streak-stats.demolab.com/?user=PrathushPillai&theme=tokyonight&hide_border=true&background=0F2027" width="66%" />
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PrathushPillai&theme=tokyo-night&hide_border=true&bg_color=0F2027" width="90%" />
 
 </div>
 
