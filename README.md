@@ -6,7 +6,7 @@
 <br/>
 
 <!-- Typing subtitle -->
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=40&lines=Building+FreshJobs%3A+real-time+job+%2B+visa+tracking+at+scale;Building+ETL+pipelines+that+actually+scale;dbt+%2B+Snowflake+%2B+Airflow+%2B+Docker;Agentic+AI+with+Claude%2C+MCP+%26+RAG;MS+Info+Systems+%40+Northeastern" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&height=40&lines=Building+FreshJobs%3A+live+job+%2B+visa+tracking;Building+ETL+pipelines+that+actually+scale;dbt+%2B+Snowflake+%2B+Airflow+%2B+Databricks+%2B+Docker;Agentic+AI+with+Claude%2C+MCP+%26+RAG;MS+Info+Systems+%40+Northeastern" alt="Typing SVG" />
 
 <br/><br/>
 
