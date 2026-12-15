@@ -6,13 +6,14 @@
 <br/>
 
 <!-- Typing subtitle -->
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=40&lines=Building+ETL+pipelines+that+actually+scale;dbt+%2B+Snowflake+%2B+Airflow+%2B+Docker;Agentic+AI+with+Claude%2C+MCP+%26+RAG;MS+Info+Systems+%40+Northeastern" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=40&lines=Building+FreshJobs%3A+real-time+job+%2B+visa+tracking+at+scale;Building+ETL+pipelines+that+actually+scale;dbt+%2B+Snowflake+%2B+Airflow+%2B+Docker;Agentic+AI+with+Claude%2C+MCP+%26+RAG;MS+Info+Systems+%40+Northeastern" alt="Typing SVG" />
 
 <br/><br/>
 
 <a href="https://linkedin.com/in/prathushpillai"><img src="https://img.shields.io/badge/LinkedIn-38BDF8?style=for-the-badge&logo=linkedin&logoColor=0F2027" /></a>
 <a href="mailto:prathushpillai55@gmail.com"><img src="https://img.shields.io/badge/Email-38BDF8?style=for-the-badge&logo=gmail&logoColor=0F2027" /></a>
 <a href="https://github.com/PrathushPillai"><img src="https://img.shields.io/badge/GitHub-38BDF8?style=for-the-badge&logo=github&logoColor=0F2027" /></a>
+<a href="./resume.pdf"><img src="https://img.shields.io/badge/Resume-22C55E?style=for-the-badge&logo=readdotcv&logoColor=0F2027" /></a>
 
 <br/>
 
@@ -34,8 +35,9 @@
 <tr><td><b>🏅 Certified</b></td><td>Microsoft Certified: Fabric Data Engineer Associate (DP-700)</td></tr>
 <tr><td><b>🧑‍🏫 Current</b></td><td>Teaching Assistant, DAMG 7370 — mentoring 50+ grad students on Snowflake, Databricks, dbt, Airflow</td></tr>
 <tr><td><b>🏢 Past</b></td><td>Data Engineer Co-Op @ BorgWarner — ETL pipelines + dimensional model (SQL, dbt, ADF), $50K/yr saved, 283→0 non-compliant systems</td></tr>
+<tr><td><b>🚀 Building now</b></td><td>FreshJobs — real-time job-aggregation &amp; visa-sponsorship platform tracking 2.8M+ jobs across 50,000+ employer boards, live now</td></tr>
 <tr><td><b>🛠️ Also built</b></td><td>End-to-end RAG + text-to-SQL layer on a 10M+ row Snowflake pipeline; multi-agent system with Claude, OpenAI &amp; MCP</td></tr>
-<tr><td><b>💬 Ask me about</b></td><td>ETL design, dbt modeling, Snowflake, Power BI/Tableau, Azure Data Factory, agentic AI &amp; RAG</td></tr>
+<tr><td><b>💬 Ask me about</b></td><td>ETL design, dbt modeling, Snowflake, Power BI/Tableau, Azure Data Factory, agentic AI &amp; RAG, full-stack systems (FastAPI/React)</td></tr>
 </table>
 
 </div>
@@ -61,6 +63,13 @@
 <img src="https://img.shields.io/badge/Microsoft%20Fabric-2C5364?style=for-the-badge&logo=microsoft&logoColor=38BDF8" />
 <img src="https://img.shields.io/badge/AWS%20Cloud-2C5364?style=for-the-badge&logo=amazonaws&logoColor=38BDF8" />
 <img src="https://img.shields.io/badge/Azure%20Cloud-2C5364?style=for-the-badge&logo=microsoftazure&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Google%20Cloud-2C5364?style=for-the-badge&logo=googlecloud&logoColor=38BDF8" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/FastAPI-8B5CF6?style=for-the-badge&logo=fastapi&logoColor=0F2027" />
+<img src="https://img.shields.io/badge/React-8B5CF6?style=for-the-badge&logo=react&logoColor=0F2027" />
+<img src="https://img.shields.io/badge/TypeScript-8B5CF6?style=for-the-badge&logo=typescript&logoColor=0F2027" />
 
 <br/><br/>
 
@@ -120,8 +129,9 @@
 
 </div>
 
-- **Food AI Data Project** — End-to-end batch pipeline (AWS S3 → Snowflake → dbt → Airflow) on Medallion Architecture processing 10M+ orders; OpenAI-powered RAG layer for review sentiment enrichment, RAG-based chat, and text-to-SQL querying.
-- **AI Research Agent System** — Multi-agent, agentic workflow system using MCP (Model Context Protocol), Claude and OpenAI APIs to connect LLMs to external tools and data sources for automated, multi-step research and reporting.
+- **FreshJobs — Real-Time Job Aggregation & Visa-Sponsorship Platform** *(Nov 2026 – Present, live)* — Pipeline polling 50,000+ employer boards across 20+ hiring systems every 5-30 min, tracking 2.8M+ jobs; parallelized polling across 5 workers (72min → 6-8min) and sped full-text search 6-40s → 0.2-2s while cutting the DB from 27GB → 13.6GB; joins DOL H-1B + E-Verify data to every employer; LLM-based (Groq) work-authorization classifier (98.6% precision, 100% recall) and embeddings-based resume-to-job matching; deployed on GCP with self-healing monitoring. `Python` `FastAPI` `React` `TypeScript` `GCP`
+- **[Food AI Data Project](https://github.com/PrathushPillai/food_ai_data_project)** — End-to-end batch pipeline (AWS S3 → Snowflake → dbt → Airflow) on Medallion Architecture processing 10M+ orders; OpenAI-powered RAG layer for review sentiment enrichment, RAG-based chat, and text-to-SQL querying.
+- **[AI Research Agent System](https://github.com/PrathushPillai/multi-agent-system)** — Multi-agent, agentic workflow system using MCP (Model Context Protocol), Claude and OpenAI APIs to connect LLMs to external tools and data sources for automated, multi-step research and reporting.
 - **IMDb Analytics Platform** — Medallion Architecture ETL integrating multiple datasets into a modeled Snowflake warehouse; Tableau + Power BI dashboards on top.
 - **End-to-End LA Crime Analytics** — PySpark pipeline processing large, complex datasets; SCD-modeled schema for scalable reporting.
 
