@@ -33,7 +33,7 @@
 <tr><td><b>🎓 Education</b></td><td>MS Information Systems @ Northeastern University (2024–2026)</td></tr>
 <tr><td><b>🏅 Certified</b></td><td>Microsoft Certified: Fabric Data Engineer Associate (DP-700)</td></tr>
 <tr><td><b>🧑‍🏫 Current</b></td><td>Teaching Assistant, DAMG 7370 — mentoring 50+ grad students on Snowflake, Databricks, dbt, Airflow</td></tr>
-<tr><td><b>🏢 Past</b></td><td>IT Co-Op @ BorgWarner — ETL pipeline (Python + ADF), $50K/yr saved, 283→0 non-compliant systems</td></tr>
+<tr><td><b>🏢 Past</b></td><td>Data Engineer Co-Op @ BorgWarner — ETL pipelines + dimensional model (SQL, dbt, ADF), $50K/yr saved, 283→0 non-compliant systems</td></tr>
 <tr><td><b>🛠️ Also built</b></td><td>End-to-end RAG + text-to-SQL layer on a 10M+ row Snowflake pipeline; multi-agent system with Claude, OpenAI &amp; MCP</td></tr>
 <tr><td><b>💬 Ask me about</b></td><td>ETL design, dbt modeling, Snowflake, Power BI/Tableau, Azure Data Factory, agentic AI &amp; RAG</td></tr>
 </table>
@@ -93,15 +93,15 @@
 <table width="100%">
 <tr>
 <td width="34%"><b>Teaching Assistant</b><br/><sub>DAMG 7370 · Northeastern University</sub><br/><sub>Jan 2026 – Apr 2026</sub></td>
-<td>Mentored 50+ grad students on Snowflake, Databricks, and dbt; designed labs simulating production ETL pipelines and Airflow-orchestrated jobs, introducing AI-assisted (Claude) query optimization and debugging — 40% optimization improvement.</td>
+<td>Mentored 50+ grad students on building modern data pipelines with Snowflake, Databricks, dbt, and Airflow; designed hands-on labs on ETL/ELT design and data modeling, and introduced AI-assisted development with Claude for query optimization and pipeline debugging.</td>
 </tr>
 <tr>
-<td width="34%"><b>IT Co-Op</b><br/><sub>BorgWarner</sub><br/><sub>Jan 2025 – Jun 2025</sub></td>
-<td>Built ETL pipeline (Python + Azure Data Factory) to migrate and model data — $50K/year in cost savings. Built Power BI dashboards that took non-compliant systems from 283 to 0.</td>
+<td width="34%"><b>Data Engineer Co-Op</b><br/><sub>BorgWarner Inc.</sub><br/><sub>Jan 2025 – Jun 2025</sub></td>
+<td>Built ETL pipelines and a dimensional data model (SQL, dbt) across multiple enterprise systems to power Power BI dashboards and scorecards; implemented a data validation pipeline that took non-compliant systems from 283 to 0 (100% compliance), contributing to $50K/year in cost savings.</td>
 </tr>
 <tr>
-<td width="34%"><b>Configuration Manager / Incident Manager</b><br/><sub>Wipro Limited</sub><br/><sub>Jul 2021 – Dec 2023</sub></td>
-<td>Managed uCMDB data model — 15% increase in data accuracy, 20% fewer configuration errors. Automated breach analysis reporting for 100+ exception cases.</td>
+<td width="34%"><b>Data Engineer</b><br/><sub>Wipro Limited</sub><br/><sub>Jul 2021 – Dec 2023</sub></td>
+<td>Designed and built ETL/ELT pipelines (Python, PySpark, SQL, Azure Data Factory) across 8+ enterprise configuration sources — 20% fewer data errors, 15% higher accuracy. Resolved 100+ data discrepancies at a 98% resolution rate within a 72-hour SLA.</td>
 </tr>
 </table>
 
