@@ -1,12 +1,12 @@
 <div align="center">
 
 <!-- Wave banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Prathush%20Pillai&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Engineer%20%C2%B7%20ETL%20%C2%B7%20Analytics&descAlignY=58&descSize=20" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Prathush%20Pillai&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20%26%20AI%20Engineer%20%C2%B7%20ETL%20%C2%B7%20Analytics&descAlignY=58&descSize=20" />
 
 <br/>
 
 <!-- Typing subtitle -->
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&height=40&lines=Building+ETL+pipelines+that+actually+scale;dbt+%2B+Snowflake+%2B+Airflow+%2B+Docker;MS+Info+Systems+%40+Northeastern" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=40&lines=Building+ETL+pipelines+that+actually+scale;dbt+%2B+Snowflake+%2B+Airflow+%2B+Docker;Agentic+AI+with+Claude%2C+MCP+%26+RAG;MS+Info+Systems+%40+Northeastern" alt="Typing SVG" />
 
 <br/><br/>
 
@@ -29,12 +29,13 @@
 <table width="90%">
 <tr><td width="30%"><b>👤 Name</b></td><td>Prathush Shivprasad Pillai</td></tr>
 <tr><td><b>📍 Location</b></td><td>Boston, MA</td></tr>
-<tr><td><b>🎯 Role</b></td><td>Data Engineer — ETL pipelines, data modeling, analytics reporting</td></tr>
+<tr><td><b>🎯 Role</b></td><td>Data &amp; AI Engineer — ETL pipelines, data modeling, agentic AI, analytics reporting</td></tr>
 <tr><td><b>🎓 Education</b></td><td>MS Information Systems @ Northeastern University (2024–2026)</td></tr>
+<tr><td><b>🏅 Certified</b></td><td>Microsoft Certified: Fabric Data Engineer Associate (DP-700)</td></tr>
 <tr><td><b>🧑‍🏫 Current</b></td><td>Teaching Assistant, DAMG 7370 — mentoring 50+ grad students on Snowflake, Databricks, dbt, Airflow</td></tr>
 <tr><td><b>🏢 Past</b></td><td>IT Co-Op @ BorgWarner — ETL pipeline (Python + ADF), $50K/yr saved, 283→0 non-compliant systems</td></tr>
-<tr><td><b>🛠️ Also building</b></td><td>Personal dbt + Snowflake pipeline, orchestrated with Airflow in Docker</td></tr>
-<tr><td><b>💬 Ask me about</b></td><td>ETL design, dbt modeling, Snowflake, Power BI/Tableau, Azure Data Factory</td></tr>
+<tr><td><b>🛠️ Also built</b></td><td>End-to-end RAG + text-to-SQL layer on a 10M+ row Snowflake pipeline; multi-agent system with Claude, OpenAI &amp; MCP</td></tr>
+<tr><td><b>💬 Ask me about</b></td><td>ETL design, dbt modeling, Snowflake, Power BI/Tableau, Azure Data Factory, agentic AI &amp; RAG</td></tr>
 </table>
 
 </div>
@@ -60,7 +61,6 @@
 <img src="https://img.shields.io/badge/Microsoft%20Fabric-2C5364?style=for-the-badge&logo=microsoft&logoColor=38BDF8" />
 <img src="https://img.shields.io/badge/AWS%20Cloud-2C5364?style=for-the-badge&logo=amazonaws&logoColor=38BDF8" />
 <img src="https://img.shields.io/badge/Azure%20Cloud-2C5364?style=for-the-badge&logo=microsoftazure&logoColor=38BDF8" />
-<img src="https://img.shields.io/badge/SQL%20Server-2C5364?style=for-the-badge&logo=microsoftsqlserver&logoColor=38BDF8" />
 
 <br/><br/>
 
@@ -71,10 +71,18 @@
 
 <br/><br/>
 
+<img src="https://img.shields.io/badge/Claude-2C5364?style=for-the-badge&logo=anthropic&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/OpenAI-2C5364?style=for-the-badge&logo=openai&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/LangChain-2C5364?style=for-the-badge&logo=chainlink&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/MCP-2C5364?style=for-the-badge&logo=anthropic&logoColor=38BDF8" />
+
+<br/><br/>
+
 <img src="https://img.shields.io/badge/Data%20Warehousing-22C55E?style=flat-square" />
 <img src="https://img.shields.io/badge/Dimensional%20Modeling-22C55E?style=flat-square" />
-<img src="https://img.shields.io/badge/Star%20Schema-22C55E?style=flat-square" />
+<img src="https://img.shields.io/badge/Medallion%20Architecture-22C55E?style=flat-square" />
 <img src="https://img.shields.io/badge/ETL%2FELT-22C55E?style=flat-square" />
+<img src="https://img.shields.io/badge/RAG-22C55E?style=flat-square" />
 
 </div>
 
@@ -85,7 +93,7 @@
 <table width="100%">
 <tr>
 <td width="34%"><b>Teaching Assistant</b><br/><sub>DAMG 7370 · Northeastern University</sub><br/><sub>Jan 2026 – Apr 2026</sub></td>
-<td>Mentored 50+ grad students on Snowflake, Databricks, and dbt; designed labs simulating production ETL pipelines and Airflow-orchestrated jobs — 40% optimization improvement.</td>
+<td>Mentored 50+ grad students on Snowflake, Databricks, and dbt; designed labs simulating production ETL pipelines and Airflow-orchestrated jobs, introducing AI-assisted (Claude) query optimization and debugging — 40% optimization improvement.</td>
 </tr>
 <tr>
 <td width="34%"><b>IT Co-Op</b><br/><sub>BorgWarner</sub><br/><sub>Jan 2025 – Jun 2025</sub></td>
@@ -93,7 +101,7 @@
 </tr>
 <tr>
 <td width="34%"><b>Configuration Manager / Incident Manager</b><br/><sub>Wipro Limited</sub><br/><sub>Jul 2021 – Dec 2023</sub></td>
-<td>Managed uCMDB data model — 15% increase in data accuracy, 20% fewer configuration errors. Automated breach analysis reporting for 100+ exception cases via Jira.</td>
+<td>Managed uCMDB data model — 15% increase in data accuracy, 20% fewer configuration errors. Automated breach analysis reporting for 100+ exception cases.</td>
 </tr>
 </table>
 
@@ -112,11 +120,10 @@
 
 </div>
 
+- **Food AI Data Project** — End-to-end batch pipeline (AWS S3 → Snowflake → dbt → Airflow) on Medallion Architecture processing 10M+ orders; OpenAI-powered RAG layer for review sentiment enrichment, RAG-based chat, and text-to-SQL querying.
+- **AI Research Agent System** — Multi-agent, agentic workflow system using MCP (Model Context Protocol), Claude and OpenAI APIs to connect LLMs to external tools and data sources for automated, multi-step research and reporting.
 - **IMDb Analytics Platform** — Medallion Architecture ETL integrating multiple datasets into a modeled Snowflake warehouse; Tableau + Power BI dashboards on top.
 - **End-to-End LA Crime Analytics** — PySpark pipeline processing large, complex datasets; SCD-modeled schema for scalable reporting.
-- **AI Research Agent System** — Multi-agent system (LangChain + Streamlit) automating data extraction, wrangling, and reporting insights.
-
-> **Currently building:** a personal Zomato-style pipeline — dbt models on Snowflake, orchestrated end-to-end with Airflow in Docker.
 
 <br/>
 
@@ -142,9 +149,9 @@
 **Learning roadmap** — where I'm spending time right now:
 
 <table width="100%">
-<tr><td width="34%"><b>LLM-powered multi-agent systems</b></td><td><img src="https://img.shields.io/badge/status-actively%20building-38BDF8?style=flat-square" /></td><td>Built the AI Research Agent System (LangChain + Streamlit); now exploring LangGraph for stateful multi-step agents</td></tr>
-<tr><td><b>RAG pipelines</b></td><td><img src="https://img.shields.io/badge/status-learning-8B5CF6?style=flat-square" /></td><td>Vector search (Pinecone/Chroma) + embedding pipelines feeding into dbt-modeled warehouses</td></tr>
-<tr><td><b>Model Context Protocol (MCP)</b></td><td><img src="https://img.shields.io/badge/status-exploring-8B5CF6?style=flat-square" /></td><td>How agents connect to live data tools — relevant to ETL/orchestration work</td></tr>
+<tr><td width="34%"><b>LLM-powered multi-agent systems</b></td><td><img src="https://img.shields.io/badge/status-daily%20driver-22C55E?style=flat-square" /></td><td>Built the AI Research Agent System (MCP + Claude + OpenAI); now exploring LangGraph for stateful multi-step agents</td></tr>
+<tr><td><b>RAG pipelines</b></td><td><img src="https://img.shields.io/badge/status-actively%20building-38BDF8?style=flat-square" /></td><td>Shipped a RAG + text-to-SQL layer on the Food AI Data Project; expanding into vector search (Pinecone/Chroma)</td></tr>
+<tr><td><b>Model Context Protocol (MCP)</b></td><td><img src="https://img.shields.io/badge/status-hands--on-38BDF8?style=flat-square" /></td><td>Core to how the AI Research Agent connects to live data tools — relevant to ETL/orchestration work</td></tr>
 <tr><td><b>dbt + Airflow orchestration</b></td><td><img src="https://img.shields.io/badge/status-daily%20driver-22C55E?style=flat-square" /></td><td>Personal pipeline project, production-pattern practice</td></tr>
 <tr><td><b>Databricks + PySpark at scale</b></td><td><img src="https://img.shields.io/badge/status-daily%20driver-22C55E?style=flat-square" /></td><td>Used in LA Crime Analytics + IMDb Analytics Platform</td></tr>
 </table>
@@ -160,12 +167,7 @@
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PrathushPillai&theme=tokyonight" width="48%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=PrathushPillai&theme=tokyonight" width="48%" />
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=PrathushPillai&theme=tokyonight&hide_border=true&background=0F2027" width="66%" />
+<img src="https://streak-stats.demolab.com/?user=PrathushPillai&theme=tokyonight&hide_border=true&background=0F2027" width="66%" />
 
 <br/><br/>
 
@@ -185,5 +187,3 @@
 
 
 <br/>
-
-
