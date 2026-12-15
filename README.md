@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Wave banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Prathush%20Pillai&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20%26%20AI%20Engineer%20%C2%B7%20ETL%20%C2%B7%20Analytics&descAlignY=58&descSize=20" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Prathush%20Pillai&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
 
 <br/>
 
